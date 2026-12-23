@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <ui:Template name="Toast_Item" src="project://?fileID=9197481963319205126&amp;guid=5aa656683b294048a4294beefe1641af&amp;type=3#Toast_Item" />
+    <Style src="project://?fileID=7433441132597879392&amp;guid=ea2b71fd506b4c61a4a2c117e36bd22b&amp;type=3#Toasts" />
+    <ui:VisualElement class="sample-root sample-root-items" picking-mode="Ignore">
+        <ui:VisualElement name="gc-toast-items" class="sample-items-items" picking-mode="Ignore">
+            <ui:Instance template="Toast_Item" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

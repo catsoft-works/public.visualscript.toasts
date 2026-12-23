@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://?fileID=7433441132597879392&amp;guid=ea2b71fd506b4c61a4a2c117e36bd22b&amp;type=3#Toasts" />
+    <ui:VisualElement class="sample-toast">
+        <ui:VisualElement class="gc-toast-item-color sample-badge" picking-mode="Ignore">
+            <ui:VisualElement class="gc-toast-item-icon sample-icon" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="sample-texts" picking-mode="Ignore">
+            <ui:Label class="gc-toast-item-title sample-title" picking-mode="Ignore" />
+            <ui:Label class="gc-toast-item-description sample-description" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="gc-toast-item-dismiss sample-dismiss" />
+        <ui:VisualElement class="sample-duration-track" picking-mode="Ignore">
+            <ui:VisualElement class="gc-toast-item-duration sample-duration" picking-mode="Ignore" />
+        </ui:VisualElement>
+    </ui:VisualElement>
+</ui:UXML>

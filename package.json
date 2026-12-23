@@ -1,0 +1,37 @@
+{
+  "name": "works.catsoft.visualscript-toasts",
+  "version": "1.0.1",
+  "displayName": "Visual Script - Toasts",
+  "description": "Brief on-screen messages that any Event can show, that can be grouped with the ones alike and add up their amounts.",
+  "documentationUrl": "https://docs.visualscript.dev/toasts",
+  "licensesUrl": "https://visualscript.dev/terms-of-service",
+  "dependencies": {
+    "com.unity.ugui": "2.0.0",
+    "com.unity.modules.ui": "1.0.0",
+    "com.unity.modules.uielements": "1.0.0",
+    "works.catsoft.visualscript": "1.0.1"
+  },
+  "samples": [
+    {
+      "displayName": "Example (Unity UI)",
+      "description": "A scene that shows messages and item toasts in two corners of the screen with Unity UI skins: grouping, dismissing and awaiting toasts",
+      "path": "Samples/Example-UnityUI"
+    },
+    {
+      "displayName": "Example (UI Toolkit)",
+      "description": "The same scene as the Unity UI example, with skins built with UI Toolkit documents and a stylesheet",
+      "path": "Samples/Example-UIToolkit"
+    }
+  ],
+  "keywords": [
+    "Visual Scripting"
+  ],
+  "author": {
+    "name": "Catsoft Works",
+    "url": "https://catsoft.works",
+    "email": "hello@catsoft.works"
+  },
+  "unity": "6000.7",
+  "unityRelease": "0f1",
+  "changelogUrl": "https://docs.visualscript.dev/manual/releases"
+}

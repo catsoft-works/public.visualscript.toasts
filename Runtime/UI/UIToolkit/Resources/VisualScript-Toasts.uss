@@ -1,0 +1,11 @@
+.gc-toast-item-title { display: none; }
+.gc-toast-item-has-title .gc-toast-item-title { display: flex; }
+
+.gc-toast-item-description { display: none; }
+.gc-toast-item-has-description .gc-toast-item-description { display: flex; }
+
+.gc-toast-item-icon { display: none; }
+.gc-toast-item-has-icon .gc-toast-item-icon { display: flex; }
+
+.gc-toast-item-count { display: none; }
+.gc-toast-item-is-grouped .gc-toast-item-count { display: flex; }
